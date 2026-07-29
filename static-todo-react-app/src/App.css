@@ -1,0 +1,37 @@
+.header {
+  font-family: 'Courier New', Courier, monospace;
+  color: #c8a2c8;
+  font-style:oblique;
+  font-weight: bolder;
+  font-size: large;
+  text-align: center;
+}
+
+.todoListTitle {
+  font-weight:bolder;
+}
+.todoList {
+  font-family: 'Courier New', Courier, monospace;
+  margin-top: 25px;
+  padding-left: 41%;
+}
+
+.todoTasks {
+  /*list-style:square; */
+  list-style-type: "💀";
+  padding-left: 1.5em;
+
+}
+
+li {
+  padding-left: 0.5em;
+}
+
+li:hover {
+  background-color: #c8a2c8;
+}
+
+.footer {
+  font-family: 'Courier New', Courier, monospace;
+}
+
